@@ -1,0 +1,98 @@
+.boot34{font-size:22px;font-weight:600;color:#f6fffa;letter-spacing:3px}
+.boot34 small{display:block;color:#a9c7ce;font-size:13px;font-weight:400;letter-spacing:1px}
+.boot34 div{margin:0 auto 26px;width:32px;height:32px;border-radius:50%;border:2px solid #c2f2da38;border-top-color:#b7f1d7;animation:turn34 .93s linear infinite}
+@keyframes turn34{to{transform:rotate(360deg)}}
+/* Game HUD. Legacy observation widgets are kept in the optional classic layer. */
+body:not(.classic34) .ui,body:not(.classic34) #back34,body.classic34 #hud34,.clean #back34,.clean #hud34,body:not([data-ready]) #hud34{display:none!important}
+#hud34,#back34{font:500 14px/1.35 "Microsoft YaHei UI","PingFang SC",sans-serif;color:#f7faf9;user-select:none;-webkit-user-select:none;touch-action:manipulation;--edge34:max(19px,env(safe-area-inset-top));--pad34:22px;--ink34:#172f2d;--mint34:#b7f1d7;--muted34:#cedad9}
+#hud34{position:fixed;inset:0;pointer-events:none;z-index:6}
+.panel34,#back34,#stick34,#jump34{position:absolute;pointer-events:auto;box-shadow:0 5px 24px #07191921,inset 0 1px #ffffff0c;background:linear-gradient(125deg,rgba(20,39,43,.91),rgba(23,39,47,.84));backdrop-filter:blur(17px);-webkit-backdrop-filter:blur(17px);border:1px solid #eefcff31;border-radius:17px}
+#back34{z-index:6;bottom:105px;left:20px;padding:10px 18px}
+#hud34 button{gap:7px;justify-content:center;-webkit-tap-highlight-color:transparent;white-space:nowrap;transition:background-color .14s}
+@media(hover:hover){#hud34 button:not([aria-pressed=true]):hover{background-color:#eafff21f}}
+#hud34 button:focus-visible,.select34:focus-within{outline:2px solid #ffda9a;border-radius:9px}
+#hud34 button[aria-pressed=true]{background:var(--mint34);color:var(--ink34);font-weight:650}
+.brand34,.environment34,.modes34{top:var(--edge34)}
+.brand34{display:flex;align-items:center;left:max(var(--pad34),env(safe-area-inset-left));gap:11px;padding:11px 15px 10px 12px}
+#hud34 .emblem34{height:38px;width:38px}
+.brand34 b{display:block;font-size:16px;letter-spacing:1px}
+.select34{display:inline-flex;align-items:center;color:var(--mint34);gap:4px;position:relative}
+.select34 svg{pointer-events:none;position:absolute;right:0;width:14px;height:14px}
+#hud34 select{outline:0;border:0;background:none;color:inherit;cursor:pointer;appearance:none;-webkit-appearance:none;font-family:inherit;font-size:13px;font-weight:500;padding:0 15px 0 0;max-width:143px;height:22px;letter-spacing:.3px}
+#hud34 select option{color:#fcfffe;background:#1b3238}
+.modes34{left:50%;transform:translateX(-50%);display:flex;padding:5px;gap:2px}
+.modes34 button{height:37px;padding:0 15px;border-radius:12px}
+.environment34{right:max(var(--pad34),env(safe-area-inset-right));min-width:219px;max-height:calc(100dvh - 2 * var(--edge34));overflow:auto;scrollbar-width:thin}
+#panel34{width:100%;padding:0 15px;height:47px;border-radius:14px}
+#panel34>svg:first-child,.select34 svg{color:var(--mint34)}
+#panel34[aria-expanded=true] .chev34{transform:rotate(180deg)}
+.chev34{width:16px;height:16px;opacity:.75}
+#summary34{text-align:left;flex:1;letter-spacing:.4px}
+#settings34{width:252px;padding:0 15px 11px;border-top:1px solid #ffffff1f}
+.header34,.foot34{height:34px;display:flex;align-items:center;justify-content:space-between;font-size:12px;color:var(--muted34);letter-spacing:1px}
+.header34{margin-top:5px}
+#hud34 .auto34{font-size:12px;color:#c8d9d8;flex-direction:row-reverse;padding:4px 0 4px 6px;border-radius:6px}
+#hud34 .auto34:before{content:"";width:25px;height:14px;border-radius:10px;background:radial-gradient(circle at 7px 7px,#fff 4px,transparent 5px),#63777c}
+#hud34 .auto34[aria-pressed=true]{color:var(--mint34);background:none;font-weight:500}
+#hud34 .auto34[aria-pressed=true]:before{background:radial-gradient(circle at 18px 7px,#173332 4px,transparent 5px),var(--mint34)}
+.group34{display:flex;align-items:center;gap:3px;background:#0003;padding:3px;border-radius:11px}
+.group34 button{flex:1;height:31px;font-size:13px;border-radius:8px}
+.group34 svg{height:17px;width:17px}
+#season34 button:before{content:"";height:7px;width:7px;border-radius:50%;background:var(--season34)}
+#style34{margin-top:7px}
+.foot34{margin-top:12px;padding-top:10px;border-top:1px solid #ffffff21;height:39px;gap:14px;justify-content:start}
+#hide34{height:31px;border-radius:8px;width:34px;margin-left:auto}
+.basics34{bottom:max(22px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:18px;color:#f5f8f8;padding:7px 8px 7px 16px;font-size:13px;white-space:nowrap}
+#keys34{display:flex;align-items:center;gap:7px}
+#keys34 span{height:14px;width:1px;background:#fff4;margin:0 7px}
+#keys34 kbd{font:600 12px/22px "Segoe UI",sans-serif;padding:0 6px;min-width:20px;border-radius:6px;background:#ffffff12;border:1px solid #ffffff42}
+#keys34 kbd:not(:first-child){margin-left:7px}
+#lock34,#classic34{background:#ffffff17;color:var(--mint34);padding:9px 13px;border-radius:10px}
+#dot34{display:none;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:5px;height:5px;background:#fff9;border-radius:50%;box-shadow:0 0 3px #000a}
+.walk34 #dot34{display:block}
+#stick34,#jump34{display:none;touch-action:none}
+.walk34 #scene{cursor:crosshair}
+body.walk34 #classic34,body.walk34 #orbitHelp34,body:not(.walk34) #keys34,body:not(.walk34) #lock34{display:none}
+.clean #return{z-index:10}
+@media(pointer:coarse){.clean #return{opacity:.48}}
+@media(max-width:900px),(pointer:coarse),(max-height:490px){
+ #hud34{--edge34:max(10px,env(safe-area-inset-top));--pad34:11px}
+ #hud34 .brand34{padding:6px 11px;gap:9px;border-radius:13px}
+ .modes34{padding:4px;border-radius:13px}
+ .modes34 button{height:35px;padding:0 12px;font-size:13px}
+ .environment34{z-index:4;min-width:0}
+ #panel34{height:42px;font-size:13px;padding:0 12px}
+ .basics34{font-size:12px}
+ #hud34 .brand34 b{font-size:13px}
+ #hud34 .emblem34{width:29px;height:29px}
+ #hud34 .brand34 select{font-size:12px;max-width:110px}
+ #settings34{width:239px}
+ .header34{height:30px}
+ .group34 button{height:34px}
+}
+@media(pointer:coarse),(max-width:720px){
+ body.walk34 .basics34{display:none}
+ .walk34 #stick34,.walk34 #jump34{display:flex;bottom:max(28px,env(safe-area-inset-bottom));border-radius:60px;background:#182e377a;border:1px solid #fffa}
+ #stick34{left:max(25px,env(safe-area-inset-left));width:112px;height:112px;align-items:center}
+ #knob34{display:block;border-radius:50%;width:43px;height:43px;box-shadow:0 2px 10px #121e263d;background:#d1fff1cc;border:1px solid #fff}
+ .walk34 #jump34{width:62px;height:62px;right:max(25px,env(safe-area-inset-right));bottom:max(47px,env(safe-area-inset-bottom))}
+ #jump34 svg{width:27px;height:27px}
+ #orbitHelp34{display:none}
+ .basics34{padding:4px}
+}
+@media(max-width:720px){
+ #hud34 .emblem34,.modes34 svg{display:none}
+ .brand34{top:var(--edge34);max-width:45vw}
+ .modes34{left:auto;right:var(--pad34);transform:none}
+ .modes34 button{padding:0 10px}
+ .environment34{top:calc(var(--edge34) + 54px);max-height:calc(100dvh - var(--edge34) - 67px)}
+ #back34{bottom:114px;left:12px}
+}
+@media(max-height:490px){
+ .environment34{top:var(--edge34);max-height:calc(100dvh - 18px)}
+ #settings34{width:217px}
+ #hud34 .emblem34,.modes34 svg{display:none}
+ .modes34{left:47%;right:auto;transform:translateX(-50%)}
+ .modes34 button{padding:0 9px}
+ .environment34:has(#panel34[aria-expanded=true]){z-index:9}
+}

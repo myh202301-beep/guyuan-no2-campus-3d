@@ -1,0 +1,37 @@
+<main id="hud34" aria-label="校园漫游">
+ <div class="panel34 brand34">
+   <svg class="emblem34" viewBox="0 0 36 36"><rect width="36" height="36" rx="11" fill="#b7f1d7" stroke="none"/><path d="M6 16l12-7 12 7-12 6zM10 19v6q8 5 16 0v-6M29 17v7" stroke="#144a40" stroke-width="1.75"/></svg>
+   <div><b>固原市第二中学</b><label class="select34"><select id="place34" title="选择地点" aria-label="选择地点"></select><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></label></div>
+ </div>
+ <div class="panel34 modes34" role="group" aria-label="视角">
+  <button id="walk34" title="第一人称 F"><svg viewBox="0 0 24 24"><circle cx="14" cy="4" r="2"/><path d="m8 21 4-7-1-6 4 4 4 1M5 13l2-4 4-1M11 14l5 2 2 5"/></svg>第一人称</button>
+  <button id="orbit34" title="自由观察 F"><svg viewBox="0 0 24 24"><path d="M2 12Q12-3 22 12 12 27 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>自由观察</button>
+ </div>
+ <div class="panel34 environment34">
+  <button id="panel34" aria-controls="settings34" aria-expanded="true" aria-label="环境控制">
+    <svg viewBox="0 0 24 24"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2.4"/><circle cx="15" cy="17" r="2.4"/></svg>
+    <span id="summary34"></span><svg viewBox="0 0 24 24" class="chev34"><path d="m6 9 6 6 6-6"/></svg>
+  </button>
+  <div id="settings34">
+   <div class="header34">季节<button class="auto34" id="autoSeason34" aria-pressed="false" title="每 20 秒轮换一季">自动</button></div>
+   <div id="season34" class="group34" role="group" aria-label="季节"></div>
+   <div class="header34">时段<button class="auto34" id="autoTime34" aria-pressed="false" title="每 12 秒轮换时段">循环</button></div>
+   <div id="time34" class="group34" role="group" aria-label="时段"></div>
+   <div class="header34">天气</div>
+   <div id="weather34" class="group34" role="group" aria-label="天气"></div>
+   <div id="style34" class="group34" role="group" aria-label="夜色" hidden></div>
+   <div class="foot34"><label for="quality34">画质</label><label class="select34"><select id="quality34" aria-label="漫游画质"></select><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></label>
+   <button id="hide34" title="隐藏界面 H" aria-label="隐藏界面"><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button></div>
+  </div>
+ </div>
+ <div class="panel34 basics34">
+  <div id="keys34"><kbd>WASD</kbd>移动<kbd>Shift</kbd>奔跑<kbd>空格</kbd>跳跃<span></span>拖动转向</div>
+  <button id="lock34">锁定鼠标</button>
+  <div id="orbitHelp34">拖动旋转　右键平移　滚轮缩放</div>
+  <button id="classic34">经典工具</button>
+ </div>
+ <button id="stick34" aria-label="移动摇杆"><i id="knob34"></i></button>
+ <button id="jump34" aria-label="跳跃"><svg viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6M4 20h16"/></svg></button>
+ <div id="dot34"></div>
+</main>
+<button id="back34">返回漫游控制</button>
